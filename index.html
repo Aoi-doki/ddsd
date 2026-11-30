@@ -4,127 +4,150 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Doki Doki Second Draft</title>
-  <meta name="description" content="A free DDLC fan mod where nothing goes wrong. A whole school year with the Literature Club, on Windows and Android.">
+  <meta name="description" content="A free DDLC fan mod where nothing goes wrong: a whole school year with the Literature Club, from April to April. Windows, Linux and Android.">
   <meta property="og:title" content="Doki Doki Second Draft">
-  <meta property="og:description" content="A free DDLC fan mod where nothing goes wrong. 0.7 Theme (Acts 1 to 8) is out for Windows and Android.">
+  <meta property="og:description" content="Nothing goes wrong. A whole year of it. The free DDLC fan mod, finished: ten acts, sixteen endings.">
   <meta property="og:image" content="https://aoi-doki.github.io/ddsd/assets/banner.jpg">
   <meta property="og:type" content="website">
-  <meta name="theme-color" content="#e23a6f">
+  <meta name="theme-color" content="#b8418c">
   <link rel="icon" href="assets/favicon.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Mochiy+Pop+One&family=Yomogi&family=Zen+Maru+Gothic:wght@500;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Mochiy+Pop+One&family=Nunito:wght@400;600;700;800&family=Yomogi&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 
 <nav class="nav" id="top" aria-label="Main">
-  <a class="nav-logo" href="#top"><img src="assets/logo.png" alt=""><span>DDSD</span></a>
-  <button class="nav-toggle" aria-label="Menu" aria-expanded="false" aria-controls="nav-links">☰</button>
+  <a class="nav-logo" href="#top"><img src="assets/logo.png" alt=""><span>Second Draft</span></a>
+  <button class="nav-toggle" aria-label="Menu" aria-expanded="false" aria-controls="nav-links"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg></button>
   <div class="nav-links" id="nav-links">
-    <a href="#watch">trailer</a>
-    <a href="#club">the club</a>
-    <a href="#photos">screenshots</a>
-    <a href="#progress">progress</a>
-    <a href="#news">news</a>
-    <a href="#changelog">changelog</a>
-    <a href="https://discord.gg/FV4pHRJVMU" target="_blank" rel="noopener">discord</a>
-    <a class="nav-cta" href="install.html">Download</a>
+    <a href="#year">The year</a>
+    <a href="#club">The club</a>
+    <a href="#watch">Trailer</a>
+    <a href="#news">News</a>
+    <a href="https://discord.gg/FV4pHRJVMU" target="_blank" rel="noopener">Discord</a>
+    <a class="nav-cta" href="#get">Download</a>
   </div>
 </nav>
 
-<!-- ============================================================ HERO -->
+<main id="main">
+
 <header class="hero">
   <div class="hero-copy">
     <img class="hero-logo" src="assets/logo.png" alt="">
-    <h1>Doki Doki <span class="two">Second Draft</span></h1>
-    <p class="hero-tag">same club. kinder story.</p>
-    <p class="hero-sub">A fan mod for <b>Doki Doki Literature Club!</b> where nothing goes wrong. You join the club, and then you just
-      get to stay: a whole school year of poems, cupcakes, rainy afternoons and one very big festival. It's free.</p>
+    <h1>Doki Doki <span>Second Draft</span></h1>
+    <p class="hero-tag">Nothing goes wrong. A whole year of it.</p>
+    <p class="hero-sub">A free fan mod for <b>Doki Doki Literature Club!</b> You join the club, and this time you just get to stay:
+      poems, cupcakes, a festival, the beach, a snowy New Year at the shrine, and April again.</p>
     <div class="hero-cta">
-      <a class="btn btn-red" id="dl-main" href="install.html">
+      <a class="btn btn-main" id="dl-main" href="install.html">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m0 0-5-5m5 5 5-5M4 20h16"/></svg>
-        <span class="btn-text">Download<small id="dl-main-sub">Windows &amp; Android</small></span>
+        <span>Download<small id="dl-main-sub">Windows, Android, Mac and Linux</small></span>
       </a>
-      <a class="btn" href="#watch">
-        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>Trailer</a>
+      <a class="btn" href="#watch"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>Trailer</a>
     </div>
-    <p class="hero-note">first time? <a href="install.html">here's how to install it</a> (there's an <a href="install.html#android">Android guide</a> too)</p>
-    <div class="chibis" aria-label="The club (click them)">
-      <button aria-label="Sayori"><img src="assets/chibi/sayori_chibi.png" data-hop="assets/chibi/sayori_hop.png" alt=""></button>
-      <button aria-label="Natsuki"><img src="assets/chibi/natsuki_chibi.png" data-hop="assets/chibi/natsuki_hop.png" alt=""></button>
-      <button aria-label="Yuri"><img src="assets/chibi/yuri_chibi.png" data-hop="assets/chibi/yuri_hop.png" alt=""></button>
-      <button aria-label="Monika"><img src="assets/chibi/monika_chibi.png" data-hop="assets/chibi/monika_hop.png" alt=""></button>
-    </div>
+    <p class="hero-note">Free, always. You'll need your own copy of DDLC, which is free too at <a href="https://ddlc.moe" target="_blank" rel="noopener">ddlc.moe</a>.</p>
   </div>
-
-  <div class="hero-photo" aria-hidden="true">
-    <span class="tape tl"></span><span class="tape tr blue"></span>
-    <figure class="polaroid-big"><div class="pic"></div><figcaption>the clubroom, after school</figcaption></figure>
-    <div class="hero-girls"><img src="assets/girls/sayori.png" alt=""><img src="assets/girls/monika.png" alt=""></div>
-    <div class="sticky-new"><b>0.7 Theme is out!</b>Acts 1 to 8, a new look, summer and autumn</div>
+  <div class="hero-shot">
+    <img src="assets/year/club.jpg" alt="Sayori, Natsuki, Yuri and Monika in the clubroom. Natsuki: You had bread in your pocket. That's not persuasion, that's bribery." width="1280" height="720">
+    <p class="hero-badge"><b>1.0</b>the whole story</p>
   </div>
 </header>
 
-<main id="main">
-
-<!-- ============================================================ LETTER -->
-<section class="section" aria-labelledby="letter-title">
-  <div class="letter reveal">
-    <div class="paper">
-      <span class="tape top"></span>
-      <h2 id="letter-title">Hi! It's Sayori~</h2>
-      <p>Welcome back to the Literature Club! I know last time was... a lot. So we're doing it again, properly this time. A second draft!</p>
-      <p>There's a whole year ahead of us. Monika has plans for the festival, Natsuki has been practising cupcakes, and Yuri found a book she wants to lend you. Everybody's here, and everybody's staying.</p>
-      <p>Come sit by the window. Maybe write something for me?</p>
-      <p class="sign">love, Sayori ♥</p>
-    </div>
-    <img class="letter-chibi" src="assets/chibi/sayori_hop.png" alt="">
+<!-- ============================================================ THE YEAR -->
+<section id="year" class="section year" aria-labelledby="year-title">
+  <div class="year-head">
+    <h2 id="year-title"><span class="uline">The year</span></h2>
+    <p class="lede">Ten acts, from the day you join to the cherry trees coming back. Who you spend your time with changes how it ends.</p>
   </div>
+
+  <article class="season">
+    <p class="season-label"><span class="months">April to June</span><span class="acts">Acts 1 to 4</span></p>
+    <div class="season-text">
+      <h3>Joining the club</h3>
+      <p>Sayori drags you in, Natsuki pretends not to care, Yuri hides behind a book, and Monika has a plan for everything.</p>
+      <ul><li>Your first poems, and a poem game for four</li><li>Golden Week with each of them</li><li>A rainy June that ends in a storm nobody can walk home through</li></ul>
+    </div>
+    <figure><button data-full="assets/year/club.jpg"><img src="assets/year/club.jpg" alt="The club in the clubroom" loading="lazy" width="1280" height="720"></button>
+      <figcaption>Natsuki has opinions about recruiting</figcaption></figure>
+  </article>
+
+  <article class="season summer">
+    <p class="season-label"><span class="months">July and August</span><span class="acts">Acts 5 to 7</span></p>
+    <div class="season-text">
+      <h3>The festival, then the summer</h3>
+      <p>Two days of festival and one big question: who do you watch the fireworks with? Then the town opens up.</p>
+      <ul><li>A town map: whoever you spend the day with remembers it</li><li>The beach trip, and each girl's house</li><li>Study groups and exam results</li></ul>
+    </div>
+    <figure><button data-full="assets/year/summer.jpg"><img src="assets/year/summer.jpg" alt="Natsuki and Yuri at the beach" loading="lazy" width="1280" height="720"></button>
+      <figcaption>"We're a club. It's a club. We go to the same club. That's all it is."</figcaption></figure>
+  </article>
+
+  <article class="season autumn">
+    <p class="season-label"><span class="months">September to November</span><span class="acts">Act 8</span></p>
+    <div class="season-text">
+      <h3>What each of them carries</h3>
+      <p>Back to school, and the things nobody said in the summer come up. You can't fix them. You can be there.</p>
+      <ul><li>Sayori's cloudy week</li><li>Dinner with Natsuki's dad</li><li>Yuri's contest night, and Monika's recital</li></ul>
+    </div>
+    <figure><button data-full="assets/year/autumn.jpg"><img src="assets/year/autumn.jpg" alt="Monika on an autumn street" loading="lazy" width="1280" height="720"></button>
+      <figcaption>Monika wrote something she hasn't played for anyone</figcaption></figure>
+  </article>
+
+  <article class="season winter">
+    <p class="season-label"><span class="months">December to March</span><span class="acts">Act 9</span></p>
+    <div class="season-text">
+      <h3>Snow, and a Secret Santa</h3>
+      <p>Christmas Eve is yours to give away. Then the shrine at midnight, Valentine's Day, and the thaw.</p>
+      <ul><li>The club Secret Santa (pick a present she'll actually like)</li><li>Winter break dates: skating, hot pot, a rooftop telescope</li><li>The talk with the girl you left out</li></ul>
+    </div>
+    <figure><button data-full="assets/year/newyear.jpg"><img src="assets/year/newyear.jpg" alt="The club at the shrine on New Year's Eve" loading="lazy" width="1280" height="720"></button>
+      <figcaption>"Half our year is here. They're all looking. Good. Let them look."</figcaption></figure>
+  </article>
+
+  <article class="season">
+    <p class="season-label"><span class="months">April, again</span><span class="acts">Act 10</span></p>
+    <div class="season-text">
+      <h3>The thing you came to say</h3>
+      <p>The cherry trees come back, a nervous first-year hovers by the club table, and you finally say it.</p>
+      <ul><li>A confession for every girl, and an answer that depends on your year</li><li>A finale for the whole club, together</li><li>16 endings, and a Story map to find them</li></ul>
+    </div>
+    <figure><button data-full="assets/year/spring.jpg"><img src="assets/year/spring.jpg" alt="Sayori under the cherry trees" loading="lazy" width="1280" height="720"></button>
+      <figcaption>"I kept looking to see if you were coming."</figcaption></figure>
+  </article>
 </section>
 
-<!-- ============================================================ TRAILER -->
-<section id="watch" class="section" aria-labelledby="watch-title">
-  <div class="wrap">
-    <h2 class="title" id="watch-title" style="--tr:1.5deg">Watch</h2>
-    <div class="video-tabs" role="tablist" aria-label="Videos">
-      <button class="tab" role="tab" aria-selected="true" aria-controls="video" data-video="release">demo 2 is out</button>
-      <button class="tab" role="tab" aria-selected="false" aria-controls="video" data-video="trailer">the trailer</button>
-      <button class="tab" role="tab" aria-selected="false" aria-controls="video" data-video="teaser">demo 2 teaser</button>
-    </div>
-    <div class="video-frame reveal">
-      <span class="tape tl mint"></span>
-      <div class="video" id="video" role="tabpanel"></div>
-    </div>
-    <p class="video-note" id="video-note"></p>
-  </div>
-</section>
-
-<!-- ============================================================ CLUB -->
+<!-- ============================================================ THE CLUB -->
 <section id="club" class="section" aria-labelledby="club-title">
   <div class="wrap">
-    <h2 class="title" id="club-title" data-note="(all four are routable!)">The members</h2>
+    <h2 id="club-title"><span class="uline">The club</span></h2>
+    <p class="lede">All four have their own route, and there's one for the whole club together.</p>
     <div class="club">
-      <article class="member reveal" style="--c:var(--sayori); --bg:#dceeff"><span class="pin"></span>
+      <article class="member" style="--c:var(--sayori)">
         <div class="pic"><img src="assets/girls/sayori.png" alt="Sayori" loading="lazy"></div>
         <h3>Sayori</h3><p class="role">your neighbour since you were six</p>
         <p>Sets four alarms. Only the duck one works. She's been brave by accident her whole life, and this year she's trying to be brave on purpose.</p>
+        <q>New rule! Nobody's allowed to be sad when it snows.</q>
       </article>
-      <article class="member reveal" style="--c:var(--natsuki); --bg:#ffe0ee"><span class="pin"></span>
+      <article class="member" style="--c:var(--natsuki)">
         <div class="pic"><img src="assets/girls/natsuki.png" alt="Natsuki" loading="lazy"></div>
         <h3>Natsuki</h3><p class="role">baker, manga expert, not cute</p>
-        <p>Runs a kitchen like a very small, very loud army. Will tell you your piped whale looks sad, and then save you the lighthouse cupcake anyway.</p>
+        <p>Runs a kitchen like a very small, very loud army. Will tell you your piped whale looks sad, then save you the best cupcake anyway.</p>
+        <q>Short is better. I've been telling you that since April.</q>
       </article>
-      <article class="member reveal" style="--c:var(--yuri); --bg:#efe4ff"><span class="pin"></span>
+      <article class="member" style="--c:var(--yuri)">
         <div class="pic"><img src="assets/girls/yuri.png" alt="Yuri" loading="lazy"></div>
         <h3>Yuri</h3><p class="role">horror novels, tea, eleven candles</p>
-        <p>Texts like she's writing letters ("Warm regards, Yuri"). Quiet, until she starts talking about a book, and then you never want her to stop.</p>
+        <p>Texts like she's writing letters. Quiet, until she starts talking about a book, and then you never want her to stop.</p>
+        <q>I underlined a sentence for you. You'll know it when you see it.</q>
       </article>
-      <article class="member reveal" style="--c:var(--monika); --bg:#ddf3e3"><span class="pin"></span>
+      <article class="member" style="--c:var(--monika)">
         <div class="pic"><img src="assets/girls/monika.png" alt="Monika" loading="lazy"></div>
-        <h3>Monika</h3><p class="role">club president, laminates everything</p>
-        <p>Great at speeches, debates and paperwork. Hopeless at claw machines. She's been writing a song since April and can't find the ending.</p>
+        <h3>Monika</h3><p class="role">club president, owns a planner</p>
+        <p>Great at speeches, debates and paperwork. Hopeless at claw machines. She's been writing a waltz since April and can't find the ending.</p>
+        <q>I made a plan for today. Then I threw it away.</q>
       </article>
     </div>
   </div>
@@ -132,111 +155,109 @@
 
 <!-- ============================================================ WHAT'S IN IT -->
 <section id="inside" class="section" aria-labelledby="inside-title">
-  <div class="wrap">
-    <h2 class="title" id="inside-title" style="--tr:1deg">What's in it so far</h2>
-    <div class="checklist-wrap">
-      <div class="paper checklist reveal">
-        <span class="tape top blue"></span>
-        <h3>DDSD, 0.7 Theme</h3>
-        <ul>
-          <li>Acts 1 to 6: April to the summer festival</li>
-          <li>a phone: the girls <mark>text you at night</mark>, and sometimes call</li>
-          <li>the poem game, with new words every chapter</li>
-          <li>free time after club (bake, read, piano, or walk Sayori home)</li>
-          <li>choices that come back later, sometimes much later</li>
-          <li>lighting: sunsets, rain, candles, fireworks</li>
-          <li>a new member, Hina, who wants everyone's autograph</li>
-          <li>your name, your pronouns, and <mark>what you look like</mark></li>
-          <li>10 textbox themes, bigger text if you want it</li>
-          <li>56 achievements, a gallery and a music room</li>
-        </ul>
+  <div class="wrap inside">
+    <div>
+      <h2 id="inside-title"><span class="uline">What's in it</span></h2>
+      <div class="facts">
+        <div><b>10</b><span>acts, April to April</span></div>
+        <div><b>16</b><span>endings</span></div>
+        <div><b>5</b><span>routes</span></div>
+        <div><b>68</b><span>achievements</span></div>
+        <div><b>4</b><span>seasons</span></div>
+        <div><b>0</b><span>jump scares</span></div>
       </div>
-      <div class="side-notes">
-        <div class="sticky yellow reveal"><span class="tape top"></span><b>no horror, promise</b>
-          No jump scares, no glitches, nobody deletes anybody. Just a sweet romance with a teen cast: hand-holding, nervous confessions, a few kisses.</div>
-        <div class="sticky pink reveal"><b>Monika's piano</b>
-          She finally plays her own song this time, and there's a whole scene about why she couldn't finish it.</div>
-      </div>
+      <ul class="features">
+        <li><b>A phone</b><span>The girls text you at night, call sometimes, and send stickers back.</span></li>
+        <li><b>The poem game, every season</b><span>New words each time, and the girl who likes yours most wants to talk about it.</span></li>
+        <li><b>A town to wander</b><span>Morning and evening slots in summer and autumn. Skip someone too long and she'll tell you.</span></li>
+        <li><b>You, your way</b><span>Your name, your pronouns, and what you look like in the club photo.</span></li>
+        <li><b>Make it yours</b><span>Six colour palettes, light or night, bigger text, and a handwriting font for each girl.</span></li>
+        <li><b>Plays everywhere</b><span>Windows with a launcher that keeps it updated, Android with its own updater, and Mac and Linux. Saves can sync between your PC and phone.</span></li>
+      </ul>
+      <div class="promise"><b>No horror, promise.</b>No jump scares, no glitches, nobody deletes anybody. A sweet romance with a teen cast: hand-holding, nervous confessions, a few kisses. Some heavy moments (Sayori's bad days, Yuri's past), handled gently, with content notes.</div>
+    </div>
+    <div class="inside-shots">
+      <figure><button data-full="assets/year/menu.jpg"><img src="assets/year/menu.jpg" alt="The main menu" loading="lazy" width="1280" height="720"></button><figcaption>The main menu, with a new note from one of the girls every day</figcaption></figure>
+      <figure><button data-full="assets/year/winter.jpg"><img src="assets/year/winter.jpg" alt="Sayori in the snow" loading="lazy" width="1280" height="720"></button><figcaption>"Nobody's allowed to be sad when it snows. It melts it. That's science."</figcaption></figure>
+      <figure><button data-full="assets/shots/shot3_group_chat.jpg"><img src="assets/shots/shot3_group_chat.jpg" alt="The club group chat on the phone" loading="lazy"></button><figcaption>The group chat never sleeps</figcaption></figure>
     </div>
   </div>
 </section>
 
-<!-- ============================================================ SCREENSHOTS -->
-<section id="photos" class="section" aria-labelledby="photos-title">
+<!-- ============================================================ WATCH -->
+<section id="watch" class="section" aria-labelledby="watch-title">
   <div class="wrap">
-    <h2 class="title" id="photos-title" style="--tr:-1deg" data-note="(click to look closer)">Screenshots</h2>
-    <div class="slider">
-      <button class="slide-btn prev" aria-label="Previous screenshot">‹</button>
-      <div class="photos track" tabindex="0" aria-label="Screenshots (swipe or use the arrows)">
-      <figure class="shot reveal"><button data-full="assets/shots/shot2_club_photo.jpg"><img src="assets/shots/shot2_club_photo.jpg" alt="The Golden Week club photo" loading="lazy"></button><figcaption>Golden Week. Five people, one photo booth, one pair of cat ears.</figcaption></figure>
-      <figure class="shot reveal"><button data-full="assets/shots/lighting_sunset.jpg"><img src="assets/shots/lighting_sunset.jpg" alt="Sunset lighting" loading="lazy"></button><figcaption>Walking home at sunset.</figcaption></figure>
-      <figure class="shot reveal"><button data-full="assets/shots/shot3_group_chat.jpg"><img src="assets/shots/shot3_group_chat.jpg" alt="The club group chat" loading="lazy"></button><figcaption>The group chat never sleeps.</figcaption></figure>
-      <figure class="shot reveal"><button data-full="assets/shots/act5_sneak_01.jpg"><img src="assets/shots/act5_sneak_01.jpg" alt="Monika at the arcade" loading="lazy"></button><figcaption>Monika has never been inside an arcade. She's about to lose at everything.</figcaption></figure>
-      <figure class="shot reveal"><button data-full="assets/shots/shot5_poem_game.jpg"><img src="assets/shots/shot5_poem_game.jpg" alt="The poem game" loading="lazy"></button><figcaption>The poem game, for four now.</figcaption></figure>
-      <figure class="shot reveal"><button data-full="assets/shots/act5_sneak_02.jpg"><img src="assets/shots/act5_sneak_02.jpg" alt="Natsuki on a date" loading="lazy"></button><figcaption>Two hundred yen a week since March. Some dates are worth saving up for.</figcaption></figure>
-      <figure class="shot reveal"><button data-full="assets/shots/shot6_storm.jpg"><img src="assets/shots/shot6_storm.jpg" alt="The storm" loading="lazy"></button><figcaption>The storm nobody could walk home through.</figcaption></figure>
-      <figure class="shot reveal"><button data-full="assets/shots/lighting_candle.jpg"><img src="assets/shots/lighting_candle.jpg" alt="Candlelight" loading="lazy"></button><figcaption>Yuri's eleven candles.</figcaption></figure>
-      <figure class="shot reveal"><button data-full="assets/shots/act5_sneak_04.jpg"><img src="assets/shots/act5_sneak_04.jpg" alt="The Literature Club Charter" loading="lazy"></button><figcaption>The Club Charter, rule one. Natsuki would like to file a complaint.</figcaption></figure>
-      </div>
-      <button class="slide-btn next" aria-label="Next screenshot">›</button>
+    <h2 id="watch-title"><span class="uline">Watch</span></h2>
+    <div class="video-tabs" role="tablist" aria-label="Videos">
+      <button class="tab" role="tab" aria-selected="true" aria-controls="video" data-video="release">Release video</button>
+      <button class="tab" role="tab" aria-selected="false" aria-controls="video" data-video="trailer">Trailer</button>
+      <button class="tab" role="tab" aria-selected="false" aria-controls="video" data-video="teaser">Teaser</button>
     </div>
-    <div class="dots" aria-hidden="true"></div>
+    <div class="video" id="video" role="tabpanel"></div>
+    <p class="video-note" id="video-note"></p>
   </div>
 </section>
 
-<!-- ============================================================ PROGRESS -->
-<section id="progress" class="section" aria-labelledby="progress-title">
+<!-- ============================================================ GET IT -->
+<section id="get" class="section" aria-labelledby="get-title">
   <div class="wrap">
-    <h2 class="title" id="progress-title" style="--tr:1.5deg">Progress</h2>
-    <div class="paper todo reveal">
-      <span class="tape top mint"></span>
-      <ol>
-        <li class="done"><b>Act 1 · Intro</b><span>joining the club, cupcakes, your first poem</span><em>playable</em></li>
-        <li class="done"><b>Act 2 · First Drafts</b><span>poem day, free time, a festival plan</span><em>playable</em></li>
-        <li class="done"><b>Act 3 · Golden Week</b><span>a day out with everyone, then a day with each girl</span><em>playable</em></li>
-        <li class="done"><b>Act 4 · Rain Season</b><span>a rainy June, nightly texts, a storm</span><em>playable</em></li>
-        <li class="done"><b>Act 5 · Festival Prep</b><span>a proper date, and a Charter</span><em>new in demo 2</em></li>
-        <li class="done"><b>Act 6 · The Festival</b><span>two days, and who you watch the fireworks with</span><em>new in demo 2</em></li>
-        <li class="now"><b>The routes</b><span>summer to spring with the girl you chose (or all of them)</span><em>writing it now ✎</em></li>
-        <li><b>16 endings</b><span>Best, Romance and Missed for each girl, and a few secrets</span><em>later</em></li>
-      </ol>
+    <h2 id="get-title"><span class="uline">Get it</span></h2>
+    <p class="lede"><span id="rel-line">Version 1.0.</span> Free on every platform. Step-by-step guides are on the <a href="install.html">install page</a>.</p>
+    <div class="get">
+      <div class="get-row main">
+        <h3><svg viewBox="0 0 24 24"><path d="M3 5.5 10.5 4.4v7.1H3zM11.5 4.3 21 3v8.5h-9.5zM3 12.5h7.5v7.1L3 18.5zM11.5 12.5H21V21l-9.5-1.3z"/></svg>Windows</h3>
+        <p>An installer that finds your DDLC files and keeps the game updated.</p>
+        <div><a class="btn btn-main" data-file="DDSD-Setup.exe" href="https://github.com/Aoi-doki/ddsd-releases/releases/latest/download/DDSD-Setup.exe">DDSD-Setup.exe</a><p class="file-meta" data-meta="DDSD-Setup.exe">tiny, the game downloads inside it</p></div>
+      </div>
+      <div class="get-row">
+        <h3><svg viewBox="0 0 24 24"><path d="M7 9h10v8a1 1 0 0 1-1 1h-1v3h-2v-3h-2v3H9v-3H8a1 1 0 0 1-1-1zM5 9.5a1 1 0 0 1 2 0v5a1 1 0 0 1-2 0zM17 9.5a1 1 0 0 1 2 0v5a1 1 0 0 1-2 0zM7.2 8a4.9 4.9 0 0 1 9.6 0z"/></svg>Android</h3>
+        <p>An APK that updates itself. Follow the <a href="install.html#android">Android guide</a>, it has real screenshots.</p>
+        <div><a class="btn" data-file="DDSD.apk" href="https://github.com/Aoi-doki/ddsd-releases/releases/latest/download/DDSD.apk">DDSD.apk</a><p class="file-meta" data-meta="DDSD.apk">about 80 MB</p></div>
+      </div>
+      <div class="get-row">
+        <h3><svg viewBox="0 0 24 24"><path d="M4 4h7l2 2h7v13a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1z"/></svg>Mac and Linux</h3>
+        <p>The plain game zip, for Mac, Linux and Steam Deck (and Windows, if you'd rather not use the installer).</p>
+        <div><a class="btn" data-file="ddsd-game.zip" href="https://github.com/Aoi-doki/ddsd-releases/releases/latest/download/ddsd-game.zip">ddsd-game.zip</a><p class="file-meta" data-meta="ddsd-game.zip">about 100 MB</p></div>
+      </div>
     </div>
+    <p class="need">You'll need the original <b>Doki Doki Literature Club!</b> as well. It's free at <a href="https://ddlc.moe" target="_blank" rel="noopener">ddlc.moe</a>. Please finish it first: DDSD spoils it.</p>
   </div>
 </section>
 
 <!-- ============================================================ NEWS -->
 <section id="news" class="section" aria-labelledby="news-title">
   <div class="wrap">
-    <h2 class="title" id="news-title" style="--tr:-1.5deg">Club diary</h2>
-    <div class="news">
-      <article class="paper reveal">
-        <p class="date">28 October 2026</p>
-        <h3>Demo 2 is out (on Android too)</h3>
-        <p>You can now play all of Act 5 and Act 6, right up to the fireworks. On Windows there's an installer that keeps the game up to date, and on Android the app updates itself.</p>
-        <p>Also new: you're finally in the club photo (pick your look at the start), Monika has her own piano piece, and there's a big pile of fixes from everyone who playtested. Thank you!</p>
-        <p><a href="install.html">How to install it</a></p>
-      </article>
-      <article class="paper reveal">
-        <p class="date">25 October 2026</p>
-        <h3>Lighting and shading</h3>
-        <p>The girls now take on the light of each scene: lit from the sun's side at sunset, darker and bluer at night, warm by candlelight. Whoever's talking steps forward a little.</p>
-        <img src="assets/devlog/lighting_sheet.jpg" alt="Before and after lighting" loading="lazy">
-      </article>
-      <article class="paper reveal">
-        <p class="date">22 October 2026</p>
-        <h3>The first demo</h3>
-        <p>Acts 1 to 4: joining the club, the first poem day, Golden Week, and a rainy June that ends in a storm nobody can walk home through.</p>
-      </article>
-    </div>
-  </div>
-</section>
-
-<!-- ============================================================ CHANGELOG -->
-<section id="changelog" class="section" aria-labelledby="changelog-title">
-  <div class="wrap">
-    <h2 class="title" id="changelog-title" style="--tr:1deg">Changelog</h2>
-    <div class="changelog">
-      <details class="paper reveal" open>
+    <h2 id="news-title"><span class="uline">News</span></h2>
+    <div class="news-latest">
+      <div>
+        <p class="date">November 2026</p>
+        <h3>The whole year is here</h3>
+        <p>1.0 finishes the story. Winter has Christmas, a club Secret Santa, the shrine at midnight and Valentine's Day. Spring brings the cherry trees back, a first-year at the club table, and the thing you've been meaning to say all year.</p>
+        <p>Every ending has its own scene now, and there's a poem day every season.</p>
+      </div>
+      <div>
+        <h3>Changelog</h3>
+<div class="changelog">
+      <details open>
+        <summary><span class="ver">1.0.0</span><span class="when">30 November 2026</span></summary>
+        <h3>New</h3>
+        <ul>
+          <li>The story is finished: Act 9 (Winter) and Act 10 (Spring), with an epilogue scene for every ending</li>
+          <li>Act 9: Christmas, the club Secret Santa (an idea from Mehdi), winter break dates, New Year at the shrine with fireworks, a Lunar New Year festival (an idea from T4CTICAL EGG) and Valentine's Day</li>
+          <li>Act 10: each girl's confession, what the polycule tells the world, and the club's last meeting of the year</li>
+          <li>A poem day every season, 12 new achievements, and a Story map in Extras</li>
+          <li>New backgrounds for the town, station, shrine, snowy park and cherry trees, and every screen follows your palette</li>
+        </ul>
+        <h3>Improved</h3>
+        <ul>
+          <li>Acts 7 to 10 rewritten in a plainer voice, and the Romance endings can be reached again</li>
+        </ul>
+        <h3>Notes</h3>
+        <ul>
+          <li>Swimsuit, yukata and some autumn art are stand-ins for now. Windows may flag the unsigned launcher as a trojan: it is a false positive, and the plain game zip on the release page has no exe in it.</li>
+        </ul>
+      </details>
+      <details>
         <summary><span class="ver">0.7.0-MR-Theme</span><span class="when">21 November 2026</span></summary>
         <h3>New</h3>
         <ul>
@@ -256,7 +277,7 @@
           <li>This is the main release now: no more demo builds. The story ends after the first frost for now, and later updates carry on from there. Swimsuits, yukata and autumn art are stand-ins.</li>
         </ul>
       </details>
-      <details class="paper reveal">
+      <details>
         <summary><span class="ver">0.6.1-demo2</span><span class="when">15 November 2026</span></summary>
         <h3>New</h3>
         <ul>
@@ -269,7 +290,7 @@
           <li>The beach and festival art uses stand-ins for now. Real art is coming.</li>
         </ul>
       </details>
-      <details class="paper reveal">
+      <details>
         <summary><span class="ver">0.6.0-demo2</span><span class="when">15 November 2026</span></summary>
         <h3>New</h3>
         <ul>
@@ -288,7 +309,7 @@
           <li>A typo in Yuri's prep-weekend text</li>
         </ul>
       </details>
-      <details class="paper reveal">
+      <details>
         <summary><span class="ver">0.5.28-demo2</span><span class="when">5 November 2026</span></summary>
         <h3>New</h3>
         <ul>
@@ -312,7 +333,7 @@
           <li>Switching back to the Original theme puts every menu back exactly the way DDLC had it</li>
         </ul>
       </details>
-      <details class="paper reveal">
+      <details>
         <summary><span class="ver">0.5.26-demo2</span><span class="when">30 October 2026</span></summary>
         <h3>New</h3>
         <ul>
@@ -325,7 +346,7 @@
           <li>The thin line down the middle of the girls' sprites on bigger screens</li>
         </ul>
       </details>
-      <details class="paper reveal">
+      <details>
         <summary><span class="ver">0.5.25-demo2</span><span class="when">29 October 2026</span></summary>
         <h3>New</h3>
         <ul>
@@ -339,7 +360,7 @@
           <li>Message times no longer split onto two lines</li>
         </ul>
       </details>
-      <details class="paper reveal">
+      <details>
         <summary><span class="ver">0.5.2-demo2</span><span class="when">29 October 2026</span></summary>
         <h3>New</h3>
         <ul>
@@ -358,7 +379,7 @@
           <li>New Mods tab: My mods, Browse (the Mod Hub), Share a mod, Report</li>
         </ul>
       </details>
-      <details class="paper reveal">
+      <details>
         <summary><span class="ver">0.5.1-demo2</span><span class="when">29 October 2026</span></summary>
         <h3>New</h3>
         <ul>
@@ -372,7 +393,7 @@
           <li>Hina's homework photo in the group chat isn't a blank page any more</li>
         </ul>
       </details>
-      <details class="paper reveal">
+      <details>
         <summary><span class="ver">0.5.0-demo2</span><span class="when">28 October 2026</span></summary>
         <h3>New</h3>
         <ul>
@@ -402,7 +423,7 @@
           <li>Sharp text on scaled screens (125%, 150%...), and a scrollbar on What's new</li>
         </ul>
       </details>
-      <details class="paper reveal">
+      <details>
         <summary><span class="ver">0.4.0-demo</span><span class="when">22 October 2026</span></summary>
         <h3>The first demo</h3>
         <ul>
@@ -413,40 +434,22 @@
         </ul>
       </details>
     </div>
-    <p class="center small" style="margin-top:22px">Every download is on <a href="https://github.com/Aoi-doki/ddsd-releases/releases" target="_blank" rel="noopener">GitHub Releases</a>.</p>
-  </div>
-</section>
-
-<!-- ============================================================ GET IT -->
-<section id="get" class="section" aria-labelledby="get-title">
-  <div class="wrap">
-    <h2 class="title" id="get-title" style="--tr:1deg">Get it</h2>
-    <div class="get">
-      <a class="sticky yellow reveal" href="install.html#windows"><span class="tape top"></span>
-        <span class="os"><svg viewBox="0 0 24 24"><path d="M3 5.5 10.5 4.4v7.1H3zM11.5 4.3 21 3v8.5h-9.5zM3 12.5h7.5v7.1L3 18.5zM11.5 12.5H21V21l-9.5-1.3z"/></svg>Windows</span>
-        an installer that finds your DDLC files and keeps the game updated<br><span class="go">download →</span></a>
-      <a class="sticky pink reveal" href="install.html#android"><span class="tape top blue"></span>
-        <span class="os"><svg viewBox="0 0 24 24"><path d="M7 9h10v8a1 1 0 0 1-1 1h-1v3h-2v-3h-2v3H9v-3H8a1 1 0 0 1-1-1zM5 9.5a1 1 0 0 1 2 0v5a1 1 0 0 1-2 0zM17 9.5a1 1 0 0 1 2 0v5a1 1 0 0 1-2 0zM7.2 8a4.9 4.9 0 0 1 9.6 0z"/></svg>Android</span>
-        an APK, plus a step-by-step guide with real screenshots<br><span class="go">download →</span></a>
-      <a class="sticky blue reveal" href="install.html#manual"><span class="tape top mint"></span>
-        <span class="os"><svg viewBox="0 0 24 24"><path d="M4 4h7l2 2h7v13a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1z"/></svg>Mac / Linux</span>
-        the plain game zip, for Mac, Linux and Steam Deck<br><span class="go">download →</span></a>
+    
+        <p class="small" style="margin-top:14px">Every download is on <a href="https://github.com/Aoi-doki/ddsd-releases/releases" target="_blank" rel="noopener">GitHub Releases</a>.</p>
+      </div>
     </div>
-    <p class="need">You'll need the original <span class="circle">Doki Doki Literature Club!</span> too.
-      It's free at <a href="https://ddlc.moe" target="_blank" rel="noopener">ddlc.moe</a>. Please finish it first!</p>
   </div>
 </section>
 
 <!-- ============================================================ DISCORD + NOTE -->
-<section class="section" aria-label="Discord and a note from the developer">
-  <div class="notes-row">
-    <div class="discord-card reveal">
-      <img src="assets/chibi/natsuki_hop.png" alt="">
-      <h3>There's a Discord!</h3>
-      <p>Devlogs, sneak peeks you won't see anywhere else, bug reports, poems, and far too many duck emoji.</p>
+<section class="section" aria-label="Discord and a note from the developer" style="padding-top:0">
+  <div class="wrap notes-row">
+    <div class="discord-card">
+      <h3>There's a Discord</h3>
+      <p>Devlogs, sneak peeks, bug reports, poems, and far too many duck emoji.</p>
       <a class="btn" href="https://discord.gg/FV4pHRJVMU" target="_blank" rel="noopener">Join the club</a>
     </div>
-    <div class="sticky yellow dev-note reveal"><span class="tape top"></span>
+    <div class="dev-note">
       <p>hi, I'm Aoi! I made this because DDLC's first act is one of my favourite things ever, and I wanted to see what happens if the club just... keeps going.</p>
       <p>it's free and it always will be. if you play it, come tell me what you think!</p>
       <p class="sig">Aoi ♥</p>
@@ -462,24 +465,24 @@
     <p><b>Doki Doki Second Draft</b> is a Doki Doki Literature Club fan game that is not affiliated with Team Salvato.
       It is designed to be played only after the official game has been completed. You can download Doki Doki Literature Club at
       <a href="https://ddlc.moe" target="_blank" rel="noopener">https://ddlc.moe</a>.</p>
-    <p class="small">Story and direction by Aoi. Made with Ren'Py and the DDLC Mod Template. Backgrounds by Noraneko Games, Itsu, Unicorn Creates and solarProtagonist (beach); ideas and testing by Mehdi;
+    <p class="small">Story and direction by Aoi. Made with Ren'Py and the DDLC Mod Template. Backgrounds by Uncle Mugen, FABLE ☆ FICTION (shrine), Itsu, Unicorn Creates and solarProtagonist (beach); ideas and testing by Mehdi and T4CTICAL EGG;
       Monika's sundress by RyuseDraws; MC sprites by Storm Blaze (design by Satchely) and u/shidodraws; Hina by Storm Blaze.
-      No generative AI was used for the game's art, writing or music. Full credits are in the game.</p>
+      No generative AI was used for the game's art or music. Full credits are in the game.</p>
     <p class="footer-links">
-      <a href="install.html">install</a>
+      <a href="install.html">Install</a>
       <a href="https://needy-aoi.itch.io/doki-doki-second-draft" target="_blank" rel="noopener">itch.io</a>
-      <a href="https://youtu.be/SDU9rJVWbdg" target="_blank" rel="noopener">youtube</a>
-      <a href="https://discord.gg/FV4pHRJVMU" target="_blank" rel="noopener">discord</a>
-      <a href="https://github.com/Aoi-doki/ddsd-releases/releases" target="_blank" rel="noopener">all releases</a>
+      <a href="https://youtu.be/SDU9rJVWbdg" target="_blank" rel="noopener">YouTube</a>
+      <a href="https://discord.gg/FV4pHRJVMU" target="_blank" rel="noopener">Discord</a>
+      <a href="https://github.com/Aoi-doki/ddsd-releases/releases" target="_blank" rel="noopener">All releases</a>
     </p>
   </div>
 </footer>
 
 <div class="lightbox" id="lightbox" hidden role="dialog" aria-modal="true" aria-label="Screenshot">
-  <button class="lb-close" aria-label="Close">×</button>
-  <button class="lb-prev" aria-label="Previous">‹</button>
+  <button class="lb-close" aria-label="Close"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg></button>
+  <button class="lb-prev" aria-label="Previous"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg></button>
   <figure><img alt=""><figcaption></figcaption></figure>
-  <button class="lb-next" aria-label="Next">›</button>
+  <button class="lb-next" aria-label="Next"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg></button>
 </div>
 
 <script src="script.js"></script>
