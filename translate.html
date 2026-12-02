@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Translate Doki Doki Second Draft</title>
+  <meta name="description" content="Help translate Doki Doki Second Draft into your language. Volunteer translators are credited in the game.">
+  <meta property="og:title" content="Translate Doki Doki Second Draft">
+  <meta property="og:description" content="Help bring DDSD to your language. Volunteer translators are credited in the game.">
+  <meta property="og:image" content="https://aoi-doki.github.io/ddsd/assets/banner.jpg">
+  <meta name="theme-color" content="#b8418c">
+  <link rel="icon" href="assets/favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Mochiy+Pop+One&family=Nunito:wght@400;600;700;800&family=Yomogi&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<nav class="nav" aria-label="Main">
+  <a class="nav-logo" href="index.html"><img src="assets/logo.png" alt=""><span>Second Draft</span></a>
+  <button class="nav-toggle" aria-label="Menu" aria-expanded="false" aria-controls="nav-links"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg></button>
+  <div class="nav-links" id="nav-links">
+    <a href="index.html">Home</a>
+    <a href="index.html#year">The year</a>
+    <a href="install.html#faq">Help</a>
+    <a href="https://discord.gg/FV4pHRJVMU" target="_blank" rel="noopener">Discord</a>
+    <a class="nav-cta" href="install.html">Download</a>
+  </div>
+</nav>
+
+<main id="main">
+<header class="page-head">
+  <div>
+    <h1>Help <span class="two uline">translate</span> DDSD</h1>
+    <p>Want to bring Doki Doki Second Draft to your language? Tell us a bit about yourself. Translating is volunteer work (unpaid),
+      and every translator is credited in the game and on this website. Aoi will message you on Discord.</p>
+  </div>
+  <div class="sticky"><b>What it involves</b>
+    About 100,000 words of story, phone texts and poems, in a plain text file: the English line, then a blank for yours.
+    You can work at your own pace and send it in parts.</div>
+</header>
+
+<section class="section" style="padding-top:10px">
+  <div class="wrap">
+    <form id="apply" class="apply" novalidate>
+      <label class="f">Discord username <span class="req">required</span>
+        <input name="discord" maxlength="40" required autocomplete="off"></label>
+
+      <label class="f">Which language would you translate into? <span class="req">required</span>
+        <input name="language" maxlength="40" required placeholder="For example: Russian, Spanish, Brazilian Portuguese"></label>
+
+      <fieldset class="f"><legend>How well do you know that language? <span class="req">required</span></legend>
+        <label><input type="radio" name="level" value="Native speaker" required> Native speaker</label>
+        <label><input type="radio" name="level" value="Fluent"> Fluent</label>
+        <label><input type="radio" name="level" value="Still learning"> Still learning</label></fieldset>
+
+      <fieldset class="f"><legend>How well do you read English? <span class="req">required</span></legend>
+        <label><input type="radio" name="english" value="Native" required> Native</label>
+        <label><input type="radio" name="english" value="Fluent"> Fluent</label>
+        <label><input type="radio" name="english" value="Good"> Good</label>
+        <label><input type="radio" name="english" value="Okay"> Okay</label></fieldset>
+
+      <label class="f">Have you translated anything before? Games, mods, fics, anything counts.
+        <textarea name="experience" rows="3" maxlength="1000"></textarea></label>
+
+      <fieldset class="f"><legend>What have you played?</legend>
+        <label><input type="checkbox" name="played" value="DDLC"> Doki Doki Literature Club</label>
+        <label><input type="checkbox" name="played" value="DDSD"> DDSD (any version)</label>
+        <label><input type="checkbox" name="played" value="Neither yet"> Neither yet</label></fieldset>
+
+      <fieldset class="f"><legend>How much time could you give each week?</legend>
+        <label><input type="radio" name="time" value="Under 2 hours"> Under 2 hours</label>
+        <label><input type="radio" name="time" value="2 to 5 hours"> 2 to 5 hours</label>
+        <label><input type="radio" name="time" value="5 to 10 hours"> 5 to 10 hours</label>
+        <label><input type="radio" name="time" value="More than 10 hours"> More than 10 hours</label></fieldset>
+
+      <label class="f">Translation sample <span class="req">required</span>
+        <span class="hint">Translate these three lines. Keep <code>[player]</code> and <code>{i}...{/i}</code> exactly as they are: the game fills in the name and makes the text italic.</span>
+        <span class="sample">Sayori: "I set FOUR alarms! One of them was a duck!"<br>
+          Natsuki: "It's not that I made them for you, [player]. I just made too many."<br>
+          (narration) Which is why it's strange that it's coming from {i}outside my front door.{/i}</span>
+        <textarea name="sample" rows="5" maxlength="1500" required></textarea></label>
+
+      <label class="f">Anything else you want us to know?
+        <textarea name="extra" rows="3" maxlength="800"></textarea></label>
+
+      <label class="hp" aria-hidden="true">Leave this empty <input name="website" tabindex="-1" autocomplete="off"></label>
+
+      <button class="btn btn-main" type="submit">Send application</button>
+      <p class="apply-note" id="apply-note" role="status" aria-live="polite"></p>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <img src="assets/logo.png" alt="" class="footer-logo">
+    <p><b>Doki Doki Second Draft</b> is a Doki Doki Literature Club fan game that is not affiliated with Team Salvato.
+      It is designed to be played only after the official game has been completed. You can download Doki Doki Literature Club at
+      <a href="https://ddlc.moe" target="_blank" rel="noopener">https://ddlc.moe</a>.</p>
+    <p class="footer-links">
+      <a href="index.html">Home</a>
+      <a href="https://needy-aoi.itch.io/doki-doki-second-draft" target="_blank" rel="noopener">itch.io</a>
+      <a href="https://discord.gg/FV4pHRJVMU" target="_blank" rel="noopener">discord</a>
+      <a href="translate.html">help translate</a>
+      <a href="https://github.com/Aoi-doki/ddsd-releases/releases" target="_blank" rel="noopener">all releases</a>
+    </p>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

@@ -167,3 +167,46 @@ if (ptabs.length) {
     if (!fromHash())
         choose(isAndroid ? "android" : (isMac || isLinux) ? "manual" : "windows", false);
 }
+// ------------------------------------------------------------------ translate page: translator application form
+// Posts to the Mod Hub worker, which puts it in a private Discord channel (tools/modhub/worker, /apply-translator).
+const applyForm = $("#apply");
+const applyNote = $("#apply-note");
+if (applyForm && applyNote) {
+    const HUB = "https://ddsd-modhub.callmerileyyyyy.workers.dev";
+    applyForm.addEventListener("submit", async (e) => {
+        e.preventDefault();
+        const fd = new FormData(applyForm);
+        const data = {};
+        for (const k of ["discord", "language", "level", "english", "experience", "time", "sample", "extra", "website"])
+            data[k] = String(fd.get(k) ?? "");
+        data.played = fd.getAll("played").map(String);
+        if (!data.discord || !data.language || !data.sample || !data.level || !data.english) {
+            applyNote.textContent = "Please fill in the required fields.";
+            applyNote.classList.add("bad");
+            return;
+        }
+        const btn = $("button[type=submit]", applyForm);
+        if (btn)
+            btn.disabled = true;
+        applyNote.classList.remove("bad");
+        applyNote.textContent = "Sending...";
+        try {
+            const r = await fetch(HUB + "/apply-translator", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(data) });
+            const j = await r.json().catch(() => ({}));
+            if (r.ok && j.ok) {
+                applyForm.reset();
+                applyNote.textContent = j.message || "Thanks! Aoi will message you on Discord.";
+            }
+            else {
+                applyNote.textContent = j.error || "That didn't go through. Please try again later.";
+                applyNote.classList.add("bad");
+            }
+        }
+        catch {
+            applyNote.textContent = "Couldn't reach the server. Check your connection and try again.";
+            applyNote.classList.add("bad");
+        }
+        if (btn)
+            btn.disabled = false;
+    });
+}
