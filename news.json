@@ -1,6 +1,22 @@
 {
- "updated": "2026-11-30",
+ "updated": "2026-12-04",
  "items": [
+  {
+   "kind": "devlog",
+   "title": "DDSD 1.1 is out",
+   "body": "## deeper arcs for everyone\n\nmore depth and arc improvements..\n\n**new in 1.1**\n- the girls u didn't pick still show up as friends on single routes\n- act 10 has welcome day now, and a first-year called kana (why not..  IHATEHINA.)\n- real swimsuits at the beach, yukata at the festival, winter coats outside in winter(gooners get away)\n- new backgrounds: yuri's room, monika's flat, the autumn streets, and an old courtyard for the lunar new year(we can switch them to better background.. Especially monikas flat.. its shitty.. but works well enough)\n- new clear/translucent textbox (the scene shows through), and club colours are back: the box takes the colour of whoever is talking (lightly)\n- text stays one size now, no more shrinking\n- a writing pass over the whole game (doesnt change the story)\n\nur saves carry over. windows launcher updates the game by itself, android updates in the app\n\nthank u armenianrus, KrabMan, yoru and Natsukitsundere for the ideas \n\nfull changelog: https://aoi-doki.github.io/ddsd/#changelog",
+   "image": "assets/news/devlog-1578456453432475811.jpg",
+   "link": "https://discord.gg/FV4pHRJVMU",
+   "date": "4 December 2026"
+  },
+  {
+   "kind": "devlog",
+   "title": "DDSD 1.0.1",
+   "body": "small patch :3\n\n```diff\n+ narration during phone chats shows beside the phone now\n- fixed the crash after act 1 with old saves (\"name 'start' is not defined\")\n- fixed text hiding behind the phone\n```\n\nupdate from the launcher or the app, or grab it from itch / the website",
+   "image": null,
+   "link": "https://discord.gg/FV4pHRJVMU",
+   "date": "30 November 2026"
+  },
   {
    "kind": "devlog",
    "title": "DDSD 1.0 is out",
@@ -184,22 +200,6 @@
    "image": "assets/news/devlog-1563635632213860452.jpg",
    "link": "https://discord.gg/FV4pHRJVMU",
    "date": "24 October 2026"
-  },
-  {
-   "kind": "devlog",
-   "title": "Act 5 is being worked on right now!",
-   "body": "Hello! \nI am **Riri** Im working now on ACT 5 of the mod **Doki Doki Second Draft**\n\n# Demo 2 might come out after ACT 5 or ACT 6!\n\nI cant wait for you guys to try it out!\n\n- Riri!",
-   "image": "assets/news/devlog-1563606867052208238.jpg",
-   "link": "https://discord.gg/FV4pHRJVMU",
-   "date": "24 October 2026"
-  },
-  {
-   "kind": "devlog",
-   "title": "🌸 The DDSD demo is OUT!",
-   "body": "**Acts 1 to 4 are playable right now, for free:**\n👉 **https://needy-aoi.itch.io/doki-doki-second-draft**\n\nAbout 40,000 words of club life: joining the club, the first poem day, Golden Week with a day out with each girl, and a rainy June that ends in a storm nobody can walk home through. ☔\n\n**How to install:** unzip it, then copy `audio.rpa`, `fonts.rpa` and `images.rpa` from your DDLC `game` folder into DDSD's `game` folder, and run `DokiDokiSecondDraft.exe`. You need DDLC (free at ddlc.moe).\n\n🎬 **Trailer:** https://youtu.be/SDU9rJVWbdg\n\nPlease tell us what you think in **#chapter-feedback**, and report anything broken in **#bug-reports**. It's a work in progress, so everything is subject to change, and your feedback really shapes it. 💕\n\nNext up: Act 5, Festival Prep. 🎪",
-   "image": "assets/news/devlog-1562726873459593216.jpg",
-   "link": "https://discord.gg/FV4pHRJVMU",
-   "date": "22 October 2026"
   }
  ]
 }
